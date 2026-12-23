@@ -12,10 +12,10 @@ Driving, mapping, navigation, camera features and 3D maps for the Hiwonder Mento
    ```
    ssh ubuntu@THE_IP_ADDRESS
    ```
-3. Download the files on the Pi. Replace `YOUR_NAME` with the GitHub name in this page's address:
+3. Download the files on the Pi:
 
    ```
-   curl -fL https://github.com/YOUR_NAME/mentorpi-robot/archive/refs/heads/main.tar.gz | tar xz
+   curl -fL https://github.com/b240077/mentorpi-robot/archive/refs/heads/main.tar.gz | tar xz
    ```
 4. Install everything. It takes 2 to 3 hours, mostly waiting, and downloads several GB:
 
@@ -52,9 +52,9 @@ Run `~/add_wifi.sh` while the robot is still on a network that works, then resta
 | File | What it does |
 |---|---|
 | `install.sh` | runs the three scripts below in order |
-| `scripts/mentorpi_setup.sh` | ROS 2 Humble, Hiwonder's code, LiDAR driver, fixes |
-| `scripts/picam_setup.sh` | ball, line, hand, YOLO, camera pages |
-| `scripts/depth_setup.sh` | depth camera, 3D maps, control page |
+| `mentorpi_setup.sh` | ROS 2 Humble, Hiwonder's code, LiDAR driver, fixes |
+| `picam_setup.sh` | ball, line, hand, YOLO, camera pages |
+| `depth_setup.sh` | depth camera, 3D maps, control page |
 | `index.html` | the full guide |
 
 ## Credits

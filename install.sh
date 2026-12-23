@@ -12,7 +12,7 @@ sudo -v || { echo "Wrong password."; exit 1; }
 
 part() {  # text, script, option
   echo; echo "################  $1  ################"
-  cp "$HERE/scripts/$2" ~/ && bash ~/"$2" $3 && return
+  cp "$HERE/$2" ~/ && bash ~/"$2" $3 && return
   echo; echo "NOT FINISHED: $1"
   echo "Read the lines above, check the internet, then run again:   bash $HERE/install.sh $4"; exit 1
 }

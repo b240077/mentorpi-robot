@@ -37,6 +37,13 @@ th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-ali
 <div class="cmd lap"><div class=lab><span>Laptop (PowerShell)</span><button onclick="cp(this)">Copy</button></div><pre>ssh-keygen -R <span class=ip>PI_IP</span></pre></div>
 <h2 id=s3>4. Install everything with one script</h2>
 <p>One script installs ROS 2 Humble, Hiwonder's code, the LiDAR driver, all fixes and all helper programs. It takes roughly <b>1 to 1.5 hours</b>, mostly waiting for downloads. Keep the Pi on the USB-C charger.</p>
+<h3>Fastest way: everything from GitHub with two commands</h3>
+<p>This installs the robot software, the camera features, the depth camera and the control page in one go. It takes 2 to 3 hours, mostly waiting. Plug the depth camera in first.</p>
+<div class="cmd pi"><div class=lab><span>Pi window 1</span><button onclick="cp(this)">Copy</button></div><pre>curl -fL https://github.com/b240077/mentorpi-robot/archive/refs/heads/main.tar.gz | tar xz</pre></div>
+<div class="cmd pi"><div class=lab><span>Pi window 1</span><button onclick="cp(this)">Copy</button></div><pre>tmux new -A -s setup "bash ~/mentorpi-robot-main/install.sh; bash"</pre></div>
+<p class=ok>✅ It ends with <code>EVERYTHING IS INSTALLED</code>. If the connection drops, log in and run the second command again.</p>
+<p>Run <code>sudo reboot</code>, then go to section 5. Skip the installation parts of sections 13 and 14, they are done. With a Raspberry Pi Camera Module 2, write <code>install.sh picam</code> instead of <code>install.sh</code>.</p>
+<h3>Or step by step with the scripts in this guide</h3>
 <p><b>4a.</b> Save the script. It goes to your Downloads folder:</p>
 <p><button class=big onclick="dl()">Download mentorpi_setup.sh</button></p>
 <details><summary>The button does not work? Save the script this way</summary><p><button onclick="cs(this)">Copy the whole script</button> and then run this on the laptop. It saves the copied script into Downloads:</p>
